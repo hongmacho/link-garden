@@ -1,0 +1,202 @@
+{
+  "version": "1.0.0",
+  "lastScanned": 1779622828863,
+  "projectRoot": "/Users/hongpaul/develop/project-persnol/noname/projects/link-garden",
+  "techStack": {
+    "languages": [
+      {
+        "name": "JavaScript/TypeScript",
+        "version": null,
+        "confidence": "high",
+        "markers": [
+          "package.json"
+        ]
+      },
+      {
+        "name": "TypeScript",
+        "version": null,
+        "confidence": "high",
+        "markers": [
+          "tsconfig.json"
+        ]
+      }
+    ],
+    "frameworks": [
+      {
+        "name": "next",
+        "version": "16.2.6",
+        "category": "fullstack"
+      },
+      {
+        "name": "react",
+        "version": "19.2.4",
+        "category": "frontend"
+      },
+      {
+        "name": "react-dom",
+        "version": "19.2.4",
+        "category": "frontend"
+      }
+    ],
+    "packageManager": "npm",
+    "runtime": null
+  },
+  "build": {
+    "buildCommand": "npm run build",
+    "testCommand": null,
+    "lintCommand": "npm run lint",
+    "devCommand": "npm run dev",
+    "scripts": {
+      "dev": "next dev",
+      "build": "next build",
+      "start": "next start",
+      "lint": "eslint"
+    }
+  },
+  "conventions": {
+    "namingStyle": null,
+    "importStyle": null,
+    "testPattern": null,
+    "fileOrganization": null
+  },
+  "structure": {
+    "isMonorepo": false,
+    "workspaces": [],
+    "mainDirectories": [
+      "app",
+      "components",
+      "docs",
+      "lib",
+      "public"
+    ],
+    "gitBranches": null
+  },
+  "customNotes": [],
+  "directoryMap": {
+    "app": {
+      "path": "app",
+      "purpose": "Application code",
+      "fileCount": 4,
+      "lastAccessed": 1779622828809,
+      "keyFiles": [
+        "favicon.ico",
+        "globals.css",
+        "layout.tsx",
+        "page.tsx"
+      ]
+    },
+    "components": {
+      "path": "components",
+      "purpose": "UI components",
+      "fileCount": 0,
+      "lastAccessed": 1779622828809,
+      "keyFiles": []
+    },
+    "docs": {
+      "path": "docs",
+      "purpose": "Documentation",
+      "fileCount": 2,
+      "lastAccessed": 1779622828819,
+      "keyFiles": [
+        "PRD.md",
+        "ROADMAP.md"
+      ]
+    },
+    "lib": {
+      "path": "lib",
+      "purpose": "Library code",
+      "fileCount": 0,
+      "lastAccessed": 1779622828819,
+      "keyFiles": []
+    },
+    "public": {
+      "path": "public",
+      "purpose": "Public files",
+      "fileCount": 5,
+      "lastAccessed": 1779622828819,
+      "keyFiles": [
+        "file.svg",
+        "globe.svg",
+        "next.svg",
+        "vercel.svg",
+        "window.svg"
+      ]
+    },
+    "app/api": {
+      "path": "app/api",
+      "purpose": "API routes",
+      "fileCount": 0,
+      "lastAccessed": 1779622828820,
+      "keyFiles": []
+    }
+  },
+  "hotPaths": [
+    {
+      "path": "components/ui/badge.tsx",
+      "accessCount": 3,
+      "lastAccessed": 1779623041659,
+      "type": "file"
+    },
+    {
+      "path": "components/ui/input.tsx",
+      "accessCount": 2,
+      "lastAccessed": 1779623071411,
+      "type": "file"
+    },
+    {
+      "path": "components/ui/button.tsx",
+      "accessCount": 2,
+      "lastAccessed": 1779623076300,
+      "type": "file"
+    },
+    {
+      "path": "components/ui/tabs.tsx",
+      "accessCount": 2,
+      "lastAccessed": 1779623085108,
+      "type": "file"
+    },
+    {
+      "path": "components/ui/select.tsx",
+      "accessCount": 2,
+      "lastAccessed": 1779623086422,
+      "type": "file"
+    },
+    {
+      "path": "app/api/links/route.ts",
+      "accessCount": 2,
+      "lastAccessed": 1779623283083,
+      "type": "file"
+    },
+    {
+      "path": "app/api/links/[id]/route.ts",
+      "accessCount": 2,
+      "lastAccessed": 1779623284836,
+      "type": "file"
+    },
+    {
+      "path": "app/api/tags/route.ts",
+      "accessCount": 2,
+      "lastAccessed": 1779623286193,
+      "type": "file"
+    },
+    {
+      "path": "next.config.ts",
+      "accessCount": 2,
+      "lastAccessed": 1779623295337,
+      "type": "file"
+    },
+    {
+      "path": "lib/utils.ts",
+      "accessCount": 1,
+      "lastAccessed": 1779623123073,
+      "type": "file"
+    },
+    {
+      "path": "lib/db/index.ts",
+      "accessCount": 1,
+      "lastAccessed": 1779623331681,
+      "type": "file"
+    }
+  ],
+  "userDirectives": []
+}
