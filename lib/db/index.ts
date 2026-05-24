@@ -1,0 +1,12 @@
+import Database from 'better-sqlite3'
+import { drizzle } from 'drizzle-orm/better-sqlite3'
+import * as schema from './schema'
+import { migrate } from 'drizzle-orm/better-sqlite3/migrator'
+import path from 'path'
+
+const dbPath = path.join(process.cwd(), 'local.db')
+const sqlite = new Database(dbPath)
+export const db = drizzle(sqlite, { schema })
+
+// Run migrations
+migrate(db, { migrationsFolder: './drizzle' })
